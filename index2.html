@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<title> Mon site de reve </title>
+	
+	<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+	<div id="entete-de-page"> 
+		<p> Mon site de reve <br/> </p>
+	</div> 
+	
+	<table id="bloc-menu" border="1">
+	<tr>
+<th><a href="index.html"> Accueil </a></th>
+		<th><a href="productions.html">Productions scolaires</a></th>
+		<th><a href="passions.html">Mes passions</a></th>
+		<th><a href="videos.html">Mes vidéos</a></th>
+		<th><a href="index2.html">Mon site de reve</a></th>
+		
+		
+	</tr>
+	</table> <br/> 
+
+<h1>Bienvenue sur Mon site de reve</h1>
+
+<p>Voici les thèmes présentés sur ce site :</p>
+
+<h2>Mbappe</h2> <img src="https://e1.pxfuel.com/desktop-wallpaper/582/353/desktop-wallpaper-kylian-mbappe-real-madrid.jpg" width="300"> <img src="https://i.pinimg.com/736x/16/d9/77/16d977a9a3bfbeefdc1ac00606928b45.jpg" width="200">
+<h2>Barcelone</h2> <img src="https://icdn.semprebarca.com/wp-content/uploads/2024/11/Real-Madrid-CF-v-FC-Barcelona-1-1536x1025.jpg" width="300"> <img src="https://wallpapercave.com/wp/wp2529511.jpg" width="300">
+
+<h2>Musique de fond</h2>
+
+<audio id="musique" src="<iframe width="560" height="315" src="https://www.youtube.com/embed/zaX-2HGB33o?si=GNRSjIcIhc2a-UiG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"></audio>
+
+<button onclick="playMusic()">Play</button>
+<button onclick="pauseMusic()">Pause</button>
+<button onclick="stopMusic()">Stop</button>
+
+<header>
+    <nav>
+	<h2> A lire aussi </h2>
+    <li> <a href="https://www.fifa.com/fr/">Foot</a> </li>
+    <a href="https://www.fcbarcelona.fr/fr/">Barcelone</a> </li>
+    </nav>
+</header>
+
+<script>
+    var musique = document.getElementById("musique");
+
+    function playMusic() {
+        musique.play();
+    }
+
+    function pauseMusic() {
+        musique.pause();
+    }
+
+    function stopMusic() {
+        musique.pause();
+        musique.currentTime = 0;
+    }
+</script>
+
+</body>
+</html>

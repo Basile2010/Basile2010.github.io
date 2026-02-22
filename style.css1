@@ -1,0 +1,25 @@
+body {
+    background-color: #EDEDF7;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+nav {
+    background-color: white;
+    padding: 15px;
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #ABABD6;
+    font-size: 20px;
+}
+
+nav a:visited {
+    color: #C3C3E0;
+}
+
+nav a:hover {
+    color: #D5D5DE;
+}

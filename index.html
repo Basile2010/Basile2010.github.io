@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<title> Site de basile </title>
+	
+	<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+	<div id="entete-de-page"> 
+		<p> Site de Basile <br/> </p>
+	</div> 
+	
+	<table id="bloc-menu" border="1">
+	<tr>
+<th><a href="index.html"> Accueil </a></th>
+		<th><a href="productions.html">Productions scolaires</a></th>
+		<th><a href="passions.html">Mes passions</a></th>
+		<th><a href="videos.html">Mes vidéos</a></th>
+		<th><a href="index2.html">Mon site de reve</a></th>
+		
+		
+	</tr>
+	</table> <br/> 
+	
+	<div class="presentation">
+  <img src="https://img.freepik.com/premium-photo/modern-flat-young-caucasian-boy-with-short-brown-hair_537368-8942.jpg" alt="ceci est mon avatar" class="arrondie">
+
+  <div class="texte-presentation">
+    <h2>Je me présente...</h2>
+    <p>je suis Basile Delberghe,j'ai 15 ans et je suis en classe de seconde.En dehors de l'école j'aime faire du sport et lire des livres. 
+	J'aime aussi jouer aux jeux vidéos et faire des jeux de société.Je suis quelqu'un de très ouvert aux autres mais aussi très serviable.
+	En classe de première j'aimerais prendre les spécialités HGGSP, Maths et NSI. Je pratique du foot depuis 7 ans.</p>
+			  </div>
+</div>
+			<!--on ajoute le lien où se trouve la musique -->
+
+<div>
+
+<audio  id="zic"src="music.mp3"></audio>
+<!--on nomme les boutons et leur statut -->
+<div>
+<a href="javascript:void(0)" onclick="changeState(0)" class="bouton hover">PLAY</a>
+<a href="javascript:void(0)" onclick="changeState(1)" class="bouton">PAUSE</a>
+<a href="javascript:void(0)" onclick="changeState(2)" class="bouton active">STOP</a>
+</div>
+<!--on écrit les variable du script -->
+<script>
+<!--on attribue valeur et fonction de chaque bouton -->
+function changeState(x){
+let boutons = document.querySelectorAll(".bouton");
+let audio = document.querySelector("#zic");
+for(let i =0; i<boutons.length; i++){
+boutons[i].classList.remove("active");
+}
+boutons[x].classList.add("active");
+if(x == 0){
+audio.play();
+}
+if(x == 1){
+audio.pause();
+}
+if(x == 2){
+audio.pause();
+audio.currentTime = 0;
+}
+}
+</script></div>
+		<hr>
+		<div id="infos">
+			<h3> A lire aussi: </h3>
+			<ul>
+				<li> <a href="https://www.nike.com/be/fr/w/acg-93bsd">Nike</a> </li>
+				<li><a href="https://www.losc.fr/" target="_blank">Losc</a> </li>
+				<li><a href="https://www.adidas.fr/">Adidas</a> </li>
+			</ul>
+		</div>
+	</div> <br/> 
+	<!--en dessous mon pied de page -->
+	<div id="pied-de-page">
+		<p> Projet SNT - Dernière mise à jour : 22/02/2026 <br/>
+		Les textes et images utilisés n'engagent que son auteur : Basile</p>
+	</div> <br/> 
+
+</body>
+
+</html>
